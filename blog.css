@@ -29,6 +29,7 @@ header {
 }
 .logo {
     width: 180px;
+    height: auto;
 }
 nav ul {
     list-style: none;
@@ -387,4 +388,17 @@ nav ul {
     height: auto;
     object-fit: cover;
     max-height: 200px;
+}
+
+/* Screen-reader only text for accessible descriptive links */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

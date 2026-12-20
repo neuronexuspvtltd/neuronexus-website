@@ -25,6 +25,7 @@ header {
 }
 .logo {
     width: 180px;
+    height: auto;
 }
 nav ul {
     list-style: none;
@@ -107,6 +108,7 @@ nav a:hover {
 
   .blog-post-image {
   width: 100%;
+  height: auto;
   max-height: 500px; /* 👈 reduced height */
   object-fit: cover;
   border-radius: 10px 10px 0 0;

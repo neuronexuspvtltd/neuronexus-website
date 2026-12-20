@@ -3,22 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Neuronexus | Blog Post 1</title>
+  <title>Make Static HTML/CSS Websites Responsive | Neuronexus</title>
+  <meta name="description" content="Learn how to make your static HTML and CSS website fully responsive without frameworks like Bootstrap. A practical guide for developers and small businesses." />
+  <link rel="canonical" href="https://neuronexus.in/blogpost2.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Make Static HTML/CSS Websites Responsive | Neuronexus" />
+  <meta property="og:description" content="Learn how to make your static HTML and CSS website fully responsive without frameworks like Bootstrap. A practical guide for developers and small businesses." />
+  <meta property="og:image" content="https://neuronexus.in/nn.logo.jpg" />
+  <meta property="og:url" content="https://neuronexus.in/blogpost2.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Neuronexus Technologies" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Make Static HTML/CSS Websites Responsive | Neuronexus" />
+  <meta name="twitter:description" content="Learn how to make your static HTML and CSS website fully responsive without frameworks like Bootstrap. A practical guide for developers and small businesses." />
+  <meta name="twitter:image" content="https://neuronexus.in/nn.logo.jpg" />
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="stylesheet" href="blogpost1.css" />
-  <!-- Font Awesome for icons -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-  />
-  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Make Static HTML/CSS Websites Responsive (Without Frameworks) – Step-by-Step Guide",
+    "description": "Learn how to make your static HTML and CSS website fully responsive without frameworks like Bootstrap. A practical guide for developers and small businesses.",
+    "image": "https://neuronexus.in/nn.logo.jpg",
+    "datePublished": "2025-07-24",
+    "dateModified": "2026-12-20",
+    "author": {
+      "@type": "Organization",
+      "name": "Neuronexus Team"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Neuronexus Technologies",
+      "url": "https://neuronexus.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://neuronexus.in/nn.logo.jpg"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://neuronexus.in/blogpost2.html"
+    }
+  }
+  </script>
 </head>
 <body>
-<!-- Navbar -->
-      <header>
+  <!-- Navbar -->
+  <header>
     <div class="container nav-container" style="position: relative;">
-      <img src="nn.logo.jpg" alt="Neuronexus Logo" class="logo" />
-      <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
-      <nav>
+      <a href="index.html" class="logo-link">
+        <img src="nn-logo.webp" alt="Neuronexus Technologies Logo" class="logo" width="720" height="280" />
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
+      <nav aria-label="Main navigation">
         <ul id="navLinks">
           <li><a href="index.html">Home</a></li>
           <li><a href="index.html#services">Services</a></li>
@@ -29,7 +73,8 @@
         </ul>
       </nav>
     </div>
-  </header><script>
+  </header>
+  <script>
     const navToggle = document.getElementById('navToggle');
     const navLinks = document.getElementById('navLinks');
 
@@ -38,50 +83,69 @@
     });
   </script>
 
-<!-- Blog Post Content -->
-  <div class="blog-post-container">
-
-    <div class="blog-post-content">
-
+  <!-- Blog Post Content -->
+  <main class="blog-post-container">
+    <article class="blog-post-content">
       <h1>Make Static HTML/CSS Websites Responsive (Without Frameworks) – Step-by-Step Guide</h1>
-
-      <meta name="description"
-        content="Learn how to make your HTML/CSS website fully responsive without using any CSS frameworks like Bootstrap. A simple, clean guide for developers and small businesses.">
-
       <div class="meta">By Neuronexus Team | July 24, 2025</div>
 
-      
+      <p>
+        You do not need heavy CSS frameworks like Bootstrap or Tailwind to build a fast, mobile-friendly website. Plain HTML and modern CSS give you everything required to adapt your layout cleanly across phones, tablets, and desktops while keeping page weight minimal.
+      </p>
 
+      <h2>1. Add the Viewport Meta Tag</h2>
+      <p>
+        Every responsive site starts with <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</code> inside the <code>&lt;head&gt;</code>. Without it, mobile browsers zoom out to fit a desktop-width layout, making text tiny and buttons hard to tap.
+      </p>
 
-      
-    </div>
-  </div>
-  <a href="blog.html" class="floating-back-button">
-   Back 
-</a>
+      <h2>2. Use Fluid Widths and Box-Sizing</h2>
+      <p>
+        Apply <code>box-sizing: border-box;</code> globally so padding and borders never push elements past their container width. Prefer percentage widths, <code>max-width</code>, and relative units like <code>rem</code> or <code>clamp()</code> instead of fixed pixel widths for containers and typography.
+      </p>
 
+      <h2>3. Build Flexible Layouts with CSS Grid and Flexbox</h2>
+      <p>
+        Use <strong>Flexbox</strong> for navigation bars and button groups with <code>flex-wrap: wrap</code>, and <strong>CSS Grid</strong> for card layouts. A pattern like <code>grid-template-columns: repeat(auto-fit, minmax(260px, 1fr))</code> automatically adjusts columns based on available screen width.
+      </p>
+
+      <h2>4. Add Targeted Media Queries</h2>
+      <p>
+        Use <code>@media (max-width: 768px)</code> and <code>@media (max-width: 480px)</code> to stack multi-column sections, switch desktop menus into compact mobile toggles, and adjust spacing for smaller screens.
+      </p>
+
+      <h2>5. Make Images Scale Cleanly</h2>
+      <p>
+        Set <code>max-width: 100%; height: auto;</code> on content images and include explicit HTML <code>width</code> and <code>height</code> attributes so browsers reserve space before loading, preventing layout shifts.
+      </p>
+
+      <p>
+        Want a fast, custom-built responsive website for your business? Explore our <a href="corporate.html">corporate website projects</a> or <a href="index.html#contact">contact Neuronexus Technologies</a> to get started.
+      </p>
+    </article>
+  </main>
+
+  <a href="blog.html" class="floating-back-button">Back</a>
 
   <footer class="footer">
     <div class="container footer-content">
-        <div class="footer-left">
-            <h3>NeuroNexus</h3>
-  <p>Sanjay Ghodawat University,<br> Incubation center A block 2nd Floor, Atigre</p>
-              <p><i class="fas fa-map-marker-alt"></i> Kolhapur, Maharashtra, India</p>
-            <p><i class="fas fa-envelope"></i> contact@neuronexus.com</p>
+      <div class="footer-left">
+        <h3>NeuroNexus</h3>
+        <p>Sanjay Ghodawat University,<br> Incubation center A block 2nd Floor, Atigre</p>
+        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Kolhapur, Maharashtra, India</p>
+        <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@neuronexus.com" style="color: inherit; text-decoration: none;">contact@neuronexus.com</a></p>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://github.com/neuronexuspvtltd" target="_blank" rel="noopener noreferrer" aria-label="Neuronexus GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+          <a href="https://instagram.com/neuronexus.in" target="_blank" rel="noopener noreferrer" aria-label="Neuronexus Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="mailto:contact@neuronexus.com" aria-label="Email Neuronexus"><i class="fas fa-envelope" aria-hidden="true"></i></a>
         </div>
-        <div class="footer-social">
-            <h4>Follow Us</h4>
-            <div class="social-icons">
-                <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/neuronexuspvtltd" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://instagram.com/neuronexus.in" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="mailto:contact@neuronexus.com"><i class="fas fa-envelope"></i></a>
-            </div>
-        </div>
+      </div>
     </div>
     <div class="footer-bottom">
-        <p>&copy; 2025 NeuroNexus. All Rights Reserved.</p>
+      <p>&copy; 2025 NeuroNexus. All Rights Reserved.</p>
     </div>
-</footer>
+  </footer>
 </body>
 </html>

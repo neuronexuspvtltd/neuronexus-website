@@ -4,12 +4,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Neuronexus Blog</title>
-<meta name="description" content="Read expert articles from Neuronexus on websites, app development, tools, and digital growth for local businesses in India. Stay updated and inspired." />
+  <title>Tech & Web Development Blog | Neuronexus Technologies</title>
+  <meta name="description" content="Read practical articles from Neuronexus Technologies on business websites, responsive web development, mobile apps, and digital growth." />
+  <link rel="canonical" href="https://neuronexus.in/blog.html" />
 
-  <link rel="stylesheet" href="blog.css" /> <!-- Blog CSS -->
+  <!-- Open Graph -->
+  <meta property="og:title" content="Tech & Web Development Blog | Neuronexus Technologies" />
+  <meta property="og:description" content="Read practical articles from Neuronexus Technologies on business websites, responsive web development, mobile apps, and digital growth." />
+  <meta property="og:image" content="https://neuronexus.in/nn.logo.jpg" />
+  <meta property="og:url" content="https://neuronexus.in/blog.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Neuronexus Technologies" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tech & Web Development Blog | Neuronexus Technologies" />
+  <meta name="twitter:description" content="Read practical articles from Neuronexus Technologies on business websites, responsive web development, mobile apps, and digital growth." />
+  <meta name="twitter:image" content="https://neuronexus.in/nn.logo.jpg" />
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="blog.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Neuronexus Technologies Blog",
+    "description": "Articles on website development, mobile app development, responsive design, and digital growth for small businesses.",
+    "url": "https://neuronexus.in/blog.html",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Neuronexus Technologies",
+      "url": "https://neuronexus.in/"
+    }
+  }
+  </script>
 </head>
 
 <body>
@@ -17,12 +47,12 @@
   <header>
     <div class="container nav-container">
       <a href="index.html" class="logo-link">
-        <img src="nn.logo.jpg" alt="Neuronexus Logo" class="logo" />
+        <img src="nn-logo.webp" alt="Neuronexus Technologies Logo" class="logo" width="720" height="280" />
       </a>
 
-      <button class="menu-toggle" id="menuToggle">&#9776;</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">&#9776;</button>
 
-      <nav>
+      <nav aria-label="Main navigation">
         <ul>
           <li><a href="index.html#home">Home</a></li>
           <li><a href="index.html#services">Services</a></li>
@@ -44,34 +74,31 @@
     });
   </script>
 
-
-
   <!-- Blog Content -->
   <main class="blog">
     <h1>Our Blog</h1>
-    <p class="intro">Stay updated with our latest posts and articles.</p>
+    <p class="intro">Stay updated with our latest posts and articles on website development, mobile apps, and digital tools.</p>
 
     <div class="blog-grid">
       <article class="blog-card">
-        <img src="thumbnail1.png" alt="Why Every Local Business Needs a Website">
+        <img src="local-business-website-guide.webp" alt="Why Every Local Business Needs a Website in 2025" width="1200" height="800" loading="lazy" />
         <div class="card-content">
           <h2>Why Every Local Business Needs a Website</h2>
           <p>A website is not a luxury anymore — it’s your 24/7 salesperson. See how even small businesses can benefit
             from a simple, affordable online presence.</p>
-          <a href="why-local-businesses-need-a-website-2025.html">Read More</a>
+          <a href="why-local-businesses-need-a-website-2025.html">Read More <span class="sr-only">about Why Every Local Business Needs a Website</span></a>
         </div>
       </article>
       <article class="blog-card">
-        <h2>Web Development: The Backbone of Every Digital Brand</h2>
-        <p>Explore how our development expertise turns ideas into fast, secure, and scalable digital experiences that
-          drive real results.</p>
-        <a href="blogpost2.html">Read More</a>
+        <h2>Make Static HTML/CSS Websites Responsive (Without Frameworks)</h2>
+        <p>Learn step-by-step how to make your static HTML and CSS website mobile-friendly using viewport settings, Flexbox, Grid, and media queries.</p>
+        <a href="blogpost2.html">Read More <span class="sr-only">about Making Static HTML/CSS Websites Responsive</span></a>
       </article>
       <article class="blog-card">
         <h2>App Development: Capturing India’s Mobile-First Audience</h2>
-        <p>app into the power of mobile with custom app solutions designed scale, and connect with the nation’s
+        <p>Tap into the power of mobile with custom app solutions designed to scale and connect with India’s
           fastest-growing digital users.</p>
-        <a href="blogpost3.html">Read More</a>
+        <a href="blogpost3.html">Read More <span class="sr-only">about App Development for India's Mobile-First Audience</span></a>
       </article>
     </div>
   </main>
@@ -85,16 +112,15 @@
       <div class="footer-left">
         <h3>NeuroNexus</h3>
         <p>Sanjay Ghodawat University,<br> Incubation center A block 2nd Floor Atigre</p>
-        <p><i class="fas fa-map-marker-alt"></i> Kolhapur, Maharashtra, India</p>
-        <p><i class="fas fa-envelope"></i> contact@neuronexus.com</p>
+        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Kolhapur, Maharashtra, India</p>
+        <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@neuronexus.com" style="color: inherit; text-decoration: none;">contact@neuronexus.com</a></p>
       </div>
       <div class="footer-social">
         <h4>Follow Us</h4>
         <div class="social-icons">
-          <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
-          <a href="https://github.com/neuronexuspvtltd" target="_blank"><i class="fab fa-github"></i></a>
-          <a href="https://instagram.com/neuronexus.in" target="_blank"><i class="fab fa-instagram"></i></a>
-          <a href="mailto:contact@neuronexus.com"><i class="fas fa-envelope"></i></a>
+          <a href="https://github.com/neuronexuspvtltd" target="_blank" rel="noopener noreferrer" aria-label="Neuronexus GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+          <a href="https://instagram.com/neuronexus.in" target="_blank" rel="noopener noreferrer" aria-label="Neuronexus Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="mailto:contact@neuronexus.com" aria-label="Email Neuronexus"><i class="fas fa-envelope" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>
@@ -102,8 +128,6 @@
       <p>&copy; 2025 NeuroNexus. All Rights Reserved.</p>
     </div>
   </footer>
-
-
 </body>
 
 </html>

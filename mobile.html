@@ -1,114 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mobile Apps</title>
-    <meta name="description" content="Explore custom mobile applications built by Neuronexus. We design efficient, cross-platform apps for business and productivity." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Mobile App Development Projects | Neuronexus</title>
+  <meta name="description" content="Explore cross-platform mobile app development projects by Neuronexus Technologies, built for startups and businesses on Android and iOS." />
+  <link rel="canonical" href="https://neuronexus.in/mobile.html" />
 
-    <link rel="stylesheet" href="mobile.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Custom Mobile App Development Projects | Neuronexus" />
+  <meta property="og:description" content="Explore cross-platform mobile app development projects by Neuronexus Technologies, built for startups and businesses on Android and iOS." />
+  <meta property="og:image" content="https://neuronexus.in/nn.logo.jpg" />
+  <meta property="og:url" content="https://neuronexus.in/mobile.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Neuronexus Technologies" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Custom Mobile App Development Projects | Neuronexus" />
+  <meta name="twitter:description" content="Explore cross-platform mobile app development projects by Neuronexus Technologies, built for startups and businesses on Android and iOS." />
+  <meta name="twitter:image" content="https://neuronexus.in/nn.logo.jpg" />
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="mobile.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Mobile App Development Projects",
+    "description": "Custom cross-platform mobile application development projects built by Neuronexus Technologies.",
+    "url": "https://neuronexus.in/mobile.html",
+    "provider": {
+      "@type": "Organization",
+      "name": "Neuronexus Technologies",
+      "url": "https://neuronexus.in/"
+    }
+  }
+  </script>
 </head>
 <body>
-    <!-- Navbar -->
-<header>
-  <div class="container nav-container">
-    <a href="index.html" class="logo-link">
-      <img src="nn.logo.jpg" alt="Neuronexus Logo" class="logo" />
-    </a>
+  <!-- Navbar -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo-link">
+        <img src="nn-logo.webp" alt="Neuronexus Technologies Logo" class="logo" width="720" height="280" />
+      </a>
 
-    <button class="menu-toggle" id="menuToggle">&#9776;</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">&#9776;</button>
 
-    <nav>
-      <ul>
-        <li><a href="index.html#home">Home</a></li>
-        <li><a href="index.html#services">Services</a></li>
-        <li><a href="index.html#projects" class="active">Projects</a></li>
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-<script>
-  const menuBtn = document.getElementById("menuToggle");
-  const navList = document.querySelector("nav ul");
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#projects" class="active">Projects</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <script>
+    const menuBtn = document.getElementById("menuToggle");
+    const navList = document.querySelector("nav ul");
 
-  menuBtn.addEventListener("click", () => {
-    navList.classList.toggle("show");
-  });
-</script>
+    menuBtn.addEventListener("click", () => {
+      navList.classList.toggle("show");
+    });
+  </script>
 
-
-
-    <!-- Mobile Projects -->
+  <!-- Mobile Projects -->
+  <main>
     <section class="projects">
-        <div class="container">
-            <h2>Mobile Applications</h2>
-            <div class="projects-grid">
-                <!-- Row 1 -->
-                <div class="project-card">
-                    <img src="welnessappimg1.png" alt="Project 1" />
-                    <h3>Wellness Center Application</h3>
-                    <p>A cross-platform app to Manage the Wellness center to track all the consumers.</p>
-                </div>
-                <!-- <div class="project-card">
-                    <img src="https://source.unsplash.com/400x300/?ecommerce,app" alt="Project 2" />
-                    <h3>E-commerce App</h3>
-                    <p>An intuitive shopping experience for online retail businesses.</p>
-                </div>
-                <div class="project-card">
-                    <img src="https://source.unsplash.com/400x300/?chat,mobile" alt="Project 3" />
-                    <h3>Chat Messaging App</h3>
-                    <p>Secure and real-time messaging platform for teams.</p>
-                </div> -->
-
-                <!-- Row 2 -->
-                <!-- <div class="project-card">
-                    <img src="https://source.unsplash.com/400x300/?food,app" alt="Project 4" />
-                    <h3>Food Delivery App</h3>
-                    <p>Seamless ordering system with location tracking.</p>
-                </div>
-                <div class="project-card">
-                    <img src="https://source.unsplash.com/400x300/?banking,app" alt="Project 5" />
-                    <h3>Mobile Banking App</h3>
-                    <p>A secure and user-friendly banking experience.</p>
-                </div>
-                <div class="project-card">
-                    <img src="https://source.unsplash.com/400x300/?healthcare,app" alt="Project 6" />
-                    <h3>Healthcare App</h3>
-                    <p>Telemedicine and appointment booking made easy.</p>
-                </div> -->
-            </div>
+      <div class="container">
+        <h1>Mobile Applications</h1>
+        <p class="projects-intro">
+          Cross-platform Android and iOS mobile app development by Neuronexus Technologies, designed for intuitive user experiences and reliable business operations.
+        </p>
+        <div class="projects-grid">
+          <div class="project-card">
+            <img src="wellness-app.webp" alt="Wellness Center cross-platform mobile application built by Neuronexus" width="800" height="800" loading="lazy" />
+            <h2>Wellness Center Application</h2>
+            <p>A cross-platform app to manage the Wellness center and track all consumers effectively.</p>
+          </div>
         </div>
+      </div>
     </section>
-          <a href="index.html" class="floating-back-button">
-    Back 
-</a>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-left">
-                <h3>Neuronexus</h3>
-                <p>Sanjay Ghodawat University A block 2nd Floor Atigre</p>
-                <p><i class="fas fa-map-marker-alt"></i> Kolhapur, Maharashtra, India</p>
-                <p><i class="fas fa-envelope"></i> contact@neuronexus.com</p>
-            </div>
-            <div class="footer-social">
-                <h4>Follow Us</h4>
-                <div class="social-icons">
-<a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/neuronexuspvtltd" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://instagram.com/neuronexus.in" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="mailto:contact@neuronexus.com"><i class="fas fa-envelope"></i></a>
-                </div>
-            </div>
+  <a href="index.html" class="floating-back-button">Back</a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <h3>Neuronexus</h3>
+        <p>Sanjay Ghodawat University A block 2nd Floor Atigre</p>
+        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Kolhapur, Maharashtra, India</p>
+        <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:contact@neuronexus.com" style="color: inherit; text-decoration: none;">contact@neuronexus.com</a></p>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://github.com/neuronexuspvtltd" target="_blank" rel="noopener noreferrer" aria-label="Neuronexus GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+          <a href="https://instagram.com/neuronexus.in" target="_blank" rel="noopener noreferrer" aria-label="Neuronexus Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="mailto:contact@neuronexus.com" aria-label="Email Neuronexus"><i class="fas fa-envelope" aria-hidden="true"></i></a>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Neuronexus. All Rights Reserved.</p>
-        </div>
-    </footer>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Neuronexus. All Rights Reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>

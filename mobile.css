@@ -27,6 +27,7 @@ header {
 }
 .logo {
     width: 180px;
+    height: auto;
 }
 nav ul {
     list-style: none;
@@ -111,11 +112,21 @@ nav a:hover {
     background: #121212;
 }
 
+.projects h1,
 .projects h2 {
     text-align: center;
     font-size: 2.5rem;
     margin-bottom: 30px;
     color: #00bfa6;
+}
+
+.projects-intro {
+    text-align: center;
+    color: #ccc;
+    max-width: 720px;
+    margin: -15px auto 35px;
+    font-size: 1.05rem;
+    line-height: 1.6;
 }
 
 .projects-grid {
@@ -142,6 +153,7 @@ nav a:hover {
 
 .project-card img {
     width: 100%;
+    height: auto;
     /* height: 200px; removed for setting image */
     object-fit: cover;
 }
