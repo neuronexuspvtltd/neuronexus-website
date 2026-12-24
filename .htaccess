@@ -3,6 +3,7 @@ RewriteEngine On
 
 # 1. Force HTTPS and redirect www to non-www (single-hop 301 canonicalization)
 RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP:X-Forwarded-Proto} =http [OR]
 RewriteCond %{HTTP_HOST} ^www\.neuronexus\.in$ [NC]
 RewriteRule ^(.*)$ https://neuronexus.in/$1 [L,R=301]
 
@@ -12,6 +13,7 @@ RewriteRule ^index\.html$ https://neuronexus.in/ [L,R=301]
 
 # 3. Security Headers
 <IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"

@@ -36,7 +36,6 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-  <link rel="stylesheet" href="chatbot/chatbot.css" />
 
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
 
@@ -549,41 +548,6 @@
         });
     });
   </script>
-
-  <!-- chatbot html -->
-
-
-  <div id="chat-widget-container">
-    <button id="chat-icon-button" title="Open Chat" aria-label="Open Neuro chat assistant">
-      <i class="fas fa-comments" aria-hidden="true"></i>
-      <span class="notification-badge" style="display: none;">3</span>
-    </button>
-
-    <div id="chat-container">
-      <div class="chat-header">
-        <h3>NEURO</h3>
-        <button class="close-btn" aria-label="Close chat"><i class="fas fa-times" aria-hidden="true"></i></button>
-      </div>
-      <div id="chat-box">
-      </div>
-      <div id="chat-input-container">
-        <input type="text" id="user-input" placeholder="Type your message..." aria-label="Type your message">
-        <div class="input-buttons">
-          <input type="file" id="file-input" accept=".txt,.json,.csv,image/*,.pdf" aria-label="Upload file">
-          <button id="file-button" title="Attach File" aria-label="Attach file"><i class="fas fa-paperclip" aria-hidden="true"></i></button>
-          <button id="mike-button" title="Voice Input" aria-label="Voice input"><i class="fas fa-microphone" aria-hidden="true"></i></button>
-          <button id="send-button" title="Send Message" aria-label="Send message">
-            <i class="fas fa-paper-plane send-icon active-icon" aria-hidden="true"></i> <i class="fas fa-stop-circle stop-icon" aria-hidden="true"></i> <i
-              class="fas fa-pause-circle pause-icon" aria-hidden="true"></i> </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script src="chatbot/script.js" defer></script>
-
-  <!-- end -->
-
 
   <!-- Footer -->
   <footer class="footer">
