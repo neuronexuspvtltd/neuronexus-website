@@ -2,42 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://neuronexus.in/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>1.00</priority>
   </url>
   <url>
+    <loc>https://neuronexus.in/website-development.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://neuronexus.in/mobile-app-development.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://neuronexus.in/custom-software-development.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://neuronexus.in/seo-services.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://neuronexus.in/corporate.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://neuronexus.in/mobile.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://neuronexus.in/digitaltools.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://neuronexus.in/blog.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://neuronexus.in/why-local-businesses-need-a-website-2025.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://neuronexus.in/blogpost2.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://neuronexus.in/blogpost3.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.70</priority>
   </url>
 </urlset>

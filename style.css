@@ -336,6 +336,18 @@ body {
     margin-bottom: 15px;
     color: #00bfa6;
 }
+.service-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+.service-card-cta {
+    display: inline-block;
+    margin-top: 12px;
+    color: #00ffcc;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
 .project-card {
     text-decoration: none; /* Remove underline */
     color: inherit; /* Keep text color same as parent */
